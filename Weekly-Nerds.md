@@ -4,7 +4,7 @@ Cyd Stumpel played in Awwwards site contests.
 
 _Later on I visited the Awwwards website and was amazed of all the good projects and awesome web builds. A great website for cool inspiration!_
 
-**Design as a developer:**
+## Design as a developer:
 * Accessibility
 * Responsive Design
   * Which screen comes between mobile and desktop?
@@ -16,6 +16,28 @@ _Later on I visited the Awwwards website and was amazed of all the good projects
 
 
 # Week 2: Alvaro Montoro
+
+## CSS is for anyone
+* Color contrast
+* Reduce motion
+* Responsiveness
+* Video subtitles
+* User preferences
+
+## CSS is for drawing
+* Clip paths
+* Blender modes
+* Masks
+* Filters
+* Transformations
+
+## CSS is for coding
+* Automata
+* Small patterns
+* Complex apps
+* Pseudo-random
+* Multimedia
+
 
 # Week 3: Fenna de Wilde
 
@@ -32,3 +54,8 @@ _Later on I visited the Awwwards website and was amazed of all the good projects
 
 
 
+
+***
+
+***
+``
