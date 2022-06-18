@@ -2,11 +2,18 @@
 
 # Week 2: Alvaro Montoro
 
-# Week 1: Fenna de Wilde
+# Week 3: Fenna de Wilde
 
-# Week 1: Rik Schennink
+# Week 4: Krijn Hoetmer
 
-# Week 1: Cyd Stumpel
+# Week 5: Vitaly Friedman
 
-# Week 1: Cyd Stumpel
+# Week 6: Chanel
+
+# Week 7: Léonie Watson
+
+# Week 8: Rian Rietveld
+
+
+
 
