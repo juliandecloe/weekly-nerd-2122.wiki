@@ -155,6 +155,10 @@ const loader = new GLTFLoader();
 
 As you can see, there is a lot to learn and know about Three.js to be able to properly use it. The things I showed in this article is the basics of Three.js.
 
+## Sources
+- https://www.youtube.com/watch?v=8jP4xpga6yY
+- https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene
+
 
 
 
