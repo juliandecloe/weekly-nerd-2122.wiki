@@ -49,6 +49,7 @@ near — Camera frustum near plane.
 far — Camera frustum far plane.
 ``` 
 
+_It could be smart to make the aspect ratio responsive using window.innerWidth / window.innerHeight._
 
 
 
