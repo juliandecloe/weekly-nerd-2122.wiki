@@ -24,6 +24,10 @@ There are a few different types that can be used:
 | String   | Represents string values like "Hello world"               |
 | Number   | Is for numbers like 42                                    |
 | Boolean  | Is for the two values true and false                      |
+| Any & Unknown  | Is type can by anything                             |
+| Void  | This returns nothing                                         |
+| Never  | This is something that should never occur                   |
+| Never  | This is something that should never occur                   |
 
 ### Arrays
 There are multiple ways to define an array in Typescript:
