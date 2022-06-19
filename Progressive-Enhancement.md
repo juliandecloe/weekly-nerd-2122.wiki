@@ -34,6 +34,7 @@ Feature Detection is also possible in CSS:
 }
 ```
 
+Using feature detection you can decide how your website looks and acts on every browser.
 
 ## Source
 - https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
