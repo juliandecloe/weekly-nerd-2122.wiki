@@ -17,11 +17,35 @@ let object: {
   };
 ```
 
+### Types
 There are a few different types that can be used:
 | Type     | Explanation                                               |
 |----------|-----------------------------------------------------------|
 | String   | Represents string values like "Hello world"               |
 | Number   | Is for numbers like 42                                    |
 | Boolean  | Is for the two values true and false                      |
-| _type_[] | This is an array that can only exist out of specific type |
-| [_type_] | This is an array that can only have one specific type     |
+
+### Arrays
+There are multiple ways to define an array in Typescript:
+- `type[]` is an array that can only exist out of specific type.
+- `[type]` is an array that can only have one specific type.
+
+### Functions
+If you want to return a function in a specific type, you can use:
+```
+function plusSum():string {
+    return "hello world";
+}
+```
+If you want to return multiple different types you can use:
+```
+function plusSum(a: number, b: string) {
+    return a + b;
+}
+```
+And if you want to return nothing you can use:
+```
+function plusSum():void {
+    return a + b;
+}
+```
